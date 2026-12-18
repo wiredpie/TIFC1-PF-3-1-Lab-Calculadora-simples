@@ -7,10 +7,10 @@ while continuar == "s":
 
     print(f"""
     === calculadora ===
-    {1} - Adição
-    {2} - Subtração
-    {3} - Multiplicação
-    {4} - Divisão""")
+    1 - Adição
+    2 - Subtração
+    3 - Multiplicação
+    4 - Divisão""")
     operacao = int(input("Escolha uma operação: "))
 
     n1 = float(input("Digite o primeiro número: "))
@@ -31,7 +31,8 @@ while continuar == "s":
     else:
         print("Operação inválida.")
 
-    x = input("Deseja realizar outra operação? s/n: ")
-    if x == "n":
+
+    decisao_continuar = input("Deseja realizar outra operação? s/n: ")
+    if decisao_continuar == "n":
         continuar = "n"
         print("Calculadora encerrada.")
